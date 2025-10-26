@@ -1,0 +1,33 @@
+'placeholder':  is hint what will be filled in box.
+'required' : work tab krta hai jab form submit kr diya hai aur koi bocx empty hai to ek warning show hogi bina isko complte kiye form submit nhi kr skte
+
+'action' attribute :  generally url define krte hain jab user pura ka pura data fill kr dega to jese hi vo submit ka button dabayega browser pure data ko collect krke  apne jo url  diya hai yni server ka address le jake sra data server ko de dega
+
+# form ka action define krta hai jha pe data jake submit hoga
+
+radio bbutton :
+# label me form aur input me id define krne pr vo inpute and label apas me connect ho jte hai mtlb agr male pe click kroge tb bhi kam krega click hoga option pe
+
+# checkbox :
+label se name ata hai likhke 
+
+# select -> drop down bahut sre option me se koi option select krna
+
+# text area : use in multiple line
+
+# iframe : embeded content
+
+
+### GitHub :
+
+What is Version Control :
+1. Definition : A system to track changes in files over tiime
+2. Type : Centralized(like SVN) and Distribute(like Git).
+3.Purpose : Helps in teamwork and fixes mistakes.
+4. Snapshots: Each'commit' saves a file version.
+5. Branching : Lets you work on differect tasks separately.
+6.Merge : Combines changes from diffrent people.
+7. Undo : Easy to revent to older file versions.
+
+What is Git and GitHub :
+
